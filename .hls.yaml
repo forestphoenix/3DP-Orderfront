@@ -1,0 +1,8 @@
+# Haskell Language Server configuration
+# This file configures HLS to use stylish-haskell for formatting
+
+# Enable stylish-haskell as the formatter
+formatter:
+  stylish-haskell:
+    # Enable stylish-haskell
+    enable: true

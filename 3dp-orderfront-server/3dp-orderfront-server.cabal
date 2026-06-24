@@ -1,0 +1,116 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.37.0.
+--
+-- see: https://github.com/sol/hpack
+
+name:           3dp-orderfront-server
+version:        0.1.0.0
+description:    Please see the README on GitHub at <https://github.com/forestphoenix/3dp-orderfront-server#readme>
+homepage:       https://github.com/forestphoenix/3dp-orderfront-server#readme
+bug-reports:    https://github.com/forestphoenix/3dp-orderfront-server/issues
+author:         Lars Hollenbach
+maintainer:     forestphoenix@mailbox.org
+copyright:      MIT
+license:        BSD-3-Clause
+build-type:     Simple
+extra-source-files:
+    README.md
+    CHANGELOG.md
+
+source-repository head
+  type: git
+  location: https://github.com/forestphoenix/3dp-orderfront-server
+
+library
+  exposed-modules:
+      Api.Orders
+      Lib
+      Orders.Commands
+      Orders.Events
+      Orders.Projections
+  other-modules:
+      Paths_3dp_orderfront_server
+  autogen-modules:
+      Paths_3dp_orderfront_server
+  hs-source-dirs:
+      src
+  default-extensions:
+      NoImplicitPrelude
+      OverloadedStrings
+      DuplicateRecordFields
+      TypeApplications
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
+  build-depends:
+      aeson
+    , base >=4.7 && <5
+    , base64-bytestring
+    , http-types
+    , relude
+    , servant
+    , servant-server
+    , text
+    , time
+    , uuid-types
+    , wai
+    , warp
+  default-language: Haskell2010
+
+executable 3dp-orderfront-server-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_3dp_orderfront_server
+  autogen-modules:
+      Paths_3dp_orderfront_server
+  hs-source-dirs:
+      app
+  default-extensions:
+      NoImplicitPrelude
+      OverloadedStrings
+      DuplicateRecordFields
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      3dp-orderfront-server
+    , aeson
+    , base >=4.7 && <5
+    , base64-bytestring
+    , http-types
+    , relude
+    , servant
+    , servant-server
+    , text
+    , time
+    , uuid-types
+    , wai
+    , warp
+  default-language: Haskell2010
+
+test-suite 3dp-orderfront-server-test
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  other-modules:
+      Paths_3dp_orderfront_server
+  autogen-modules:
+      Paths_3dp_orderfront_server
+  hs-source-dirs:
+      test
+  default-extensions:
+      NoImplicitPrelude
+      OverloadedStrings
+      DuplicateRecordFields
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      3dp-orderfront-server
+    , aeson
+    , base >=4.7 && <5
+    , base64-bytestring
+    , http-types
+    , relude
+    , servant
+    , servant-server
+    , text
+    , time
+    , uuid-types
+    , wai
+    , warp
+  default-language: Haskell2010

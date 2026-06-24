@@ -1,0 +1,3 @@
+cradle:
+  stack:
+    stackYaml: "./3dp-orderfront-server/stack.yaml"
